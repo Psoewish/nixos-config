@@ -10,18 +10,9 @@
     den.url = "github:denful/den";
     import-tree.url = "github:denful/import-tree";
 
-    nix-secrets.url = "github:unnamed-systems/nix-secrets";
-    nix-secrets.inputs.nixpkgs.follows = "nixpkgs";
-    secrets.url = "git+ssh://git@github.com/psoewish/secrets";
-    secrets.flake = false;
-
     home-manager.url = "github:nix-community/home-manager";
     home-manager.inputs.nixpkgs.follows = "nixpkgs";
 
-    # stylix.url = "github:nix-community/stylix";
-    # stylix.inputs.nixpkgs.follows = "nixpkgs";
-    # basix.url = "github:notashelf/basix";
-    # basix.inputs.nixpkgs.follows = "nixpkgs";
     catppuccin.url = "github:catppuccin/nix";
     catppuccin.inputs.nixpkgs.follows = "nixpkgs";
 
