@@ -29,16 +29,12 @@ in {
       catppuccin.enable = true;
       catppuccin.autoEnable = true;
 
-      gtk = {
-        cursorTheme = {
-          package = pkgs.phinger-cursors;
-          name = "phinger-cursors-light";
-          size = 24;
-        };
-        font = {
-          name = "Inter";
-          size = 11;
-        };
+      home.pointerCursor = {
+        enable = true;
+        gtk.enable = true;
+        package = pkgs.phinger-cursors;
+        name = "phinger-cursors-light";
+        size = 24;
       };
 
       fonts.fontconfig = {
