@@ -1,12 +1,12 @@
 {
-  den.aspects.podman = {
+  den.aspects.docker = {
     nixos = {
       virtualisation = {
-        podman = {
+        docker = {
           enable = true;
-          dockerCompat = true;
-          dockerSocket.enable = true;
-          defaultNetwork.settings.dns_enabled = true;
+          daemon.settings = {
+            "log-driver" = "local";
+          };
         };
         containers.containersConf.settings = {
           network.dns_bind_port = 5335;
