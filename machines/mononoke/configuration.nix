@@ -10,11 +10,7 @@
       package = "linuxPackages";
       modules = ["kvm-intel"];
     };
-    networking = {
-      address = "192.168.1.50";
-      allowedTCPPorts = [53 80 443];
-      allowedUDPPorts = [53];
-    };
+    networking.address = "192.168.1.50";
     includes = [den.aspects.common._];
   };
 
@@ -22,22 +18,6 @@
     dev.git
     dev.editors.helix
     shell.fish
-    podman
-    nix-secrets
-
-    services.backend.nzbhydra
-    services.backend.nzbget
-    services.backend.profilarr
-    services.backend.prowlarr
-    services.backend.radarr
-    services.backend.sonarr
-    services.backend.qbittorrent
-    services.backend.wud
-
-    services.frontend.vaultwarden
-    services.frontend.silo
-
-    services.routing.technitium
-    services.routing.traefik
+    docker
   ];
 }

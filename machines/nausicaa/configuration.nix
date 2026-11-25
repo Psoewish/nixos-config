@@ -3,15 +3,11 @@
     system = "x86_64-linux";
     role = "workstation";
     users.psoewish = {};
-    theme = "soft-server";
     kernel = {
       package = "linuxPackages_zen";
       modules = ["kvm-amd"];
     };
-    networking = {
-      interface = "enp10s0";
-      address = "192.168.1.16";
-    };
+    networking.address = "192.168.1.16";
     includes = [den.aspects.common._];
   };
 
@@ -27,8 +23,6 @@
     kitty
     browsers.helium
     media._
-    # stylix
     catppuccin
-    # nix-secrets
   ];
 }
