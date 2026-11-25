@@ -1,12 +1,8 @@
 {
   den.aspects.dev.languages.nix = {
     homeManager = {pkgs, ...}: {
+      home.packages = with pkgs;[nixd nil alejandra];
       programs.helix = {
-        extraPackages = with pkgs; [
-          nixd
-          nil
-          alejandra
-        ];
         languages.language = [
           {
             name = "nix";
