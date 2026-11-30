@@ -14,7 +14,7 @@
         ];
       };
       programs.zed-editor = {
-        languages.Just.language_servers = ["just-lsp"];
+        userSettings.languages.Just.language_servers = ["just-lsp"];
         extensions = ["justfile"];
       };
     };
