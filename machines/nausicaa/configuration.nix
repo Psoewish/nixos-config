@@ -22,6 +22,6 @@
     kitty
     browsers.helium
     media._
-    catppuccin
+    theme
   ];
 }
