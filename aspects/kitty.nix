@@ -5,6 +5,7 @@
         enable = true;
         enableGitIntegration = true;
         settings = {
+          include = "themes/noctalia.conf";
           window_margin_width = 5;
           collapse_window_margins = true;
           tab_bar_filter = "session:~";

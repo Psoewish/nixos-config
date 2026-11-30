@@ -7,6 +7,10 @@
       programs.zed-editor = {
         enable = true;
         userSettings = {
+          theme = {
+            dark = "Noctalia Dark";
+            light = "Noctalia Light";
+          };
           helix_mode = true;
           prettier.allowed = true;
           cli_default_open_behavior = "existing_window";
