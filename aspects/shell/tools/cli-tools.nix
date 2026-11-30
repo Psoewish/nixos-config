@@ -19,6 +19,7 @@
         bat
         bat-extras.batman
         bat-extras.batgrep
+        btop
       ];
     };
   };
