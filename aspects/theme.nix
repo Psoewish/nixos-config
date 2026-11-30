@@ -1,4 +1,4 @@
-{inputs, ...}: let
+let
   defaultFonts = {
     serif = ["Inter"];
     sansSerif = ["Inter"];
@@ -6,11 +6,8 @@
     emoji = ["Noto Color Emoji"];
   };
 in {
-  den.aspects.catppuccin = {
+  den.aspects.theme = {
     nixos = {pkgs, ...}: {
-      imports = [inputs.catppuccin.nixosModules.catppuccin];
-      catppuccin.enable = true;
-      catppuccin.autoEnable = true;
       fonts = {
         packages = with pkgs; [
           inter
@@ -25,10 +22,6 @@ in {
     };
 
     homeManager = {pkgs, ...}: {
-      imports = [inputs.catppuccin.homeModules.catppuccin];
-      catppuccin.enable = true;
-      catppuccin.autoEnable = true;
-
       home.pointerCursor = {
         enable = true;
         gtk.enable = true;
