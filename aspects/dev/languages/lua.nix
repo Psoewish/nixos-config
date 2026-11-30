@@ -4,8 +4,7 @@
       home.packages = with pkgs; [
         lua-language-server
       ];
+      programs.zed-editor.extensions = ["lua"];
     };
-
-    zed-extensions = ["lua"];
   };
 }

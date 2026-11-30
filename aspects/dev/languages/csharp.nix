@@ -4,8 +4,7 @@
       home.packages = with pkgs; [
         csharp-ls
       ];
+      programs.zed-editor.extensions = ["csharp"];
     };
-
-    zed-extensions = ["csharp"];
   };
 }

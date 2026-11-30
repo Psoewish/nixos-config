@@ -4,8 +4,7 @@
       home.packages = with pkgs; [
         fish-lsp
       ];
+      programs.zed-editor.extensions = ["fish"];
     };
-
-    zed-extensions = ["fish"];
   };
 }

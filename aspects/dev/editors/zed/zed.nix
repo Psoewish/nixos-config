@@ -4,16 +4,9 @@
     nixos.programs.nix-ld.enable = true; # Required for extensions
 
     homeManager = {
-      lib,
-      zed-languages,
-      zed-extensions,
-      ...
-    }: {
       programs.zed-editor = {
         enable = true;
-        extensions = lib.unique zed-extensions;
         userSettings = {
-          languages = lib.mkMerge zed-languages;
           helix_mode = true;
           prettier.allowed = true;
           cli_default_open_behavior = "existing_window";

@@ -5,24 +5,18 @@
         just
         just-lsp
       ];
-    };
-
-    helix-languages = {
-      language = [
-        {
-          name = "just";
-          auto-format = true;
-          language-servers = ["just-lsp"];
-        }
-      ];
-    };
-
-    zed-languages = {
-      Just = {
-        format_on_save = "on";
-        language_servers = ["just-lsp"];
+      programs.helix = {
+        languages.language = [
+          {
+            name = "just";
+            language-servers = ["just-lsp"];
+          }
+        ];
+      };
+      programs.zed-editor = {
+        languages.Just.language_servers = ["just-lsp"];
+        extensions = ["justfile"];
       };
     };
-    zed-extensions = ["justfile"];
   };
 }

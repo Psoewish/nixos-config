@@ -4,8 +4,7 @@
       home.packages = with pkgs; [
         tombi
       ];
+      programs.zed-editor.extensions = ["toml"];
     };
-
-    zed-extensions = ["toml"];
   };
 }

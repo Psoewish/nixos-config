@@ -6,8 +6,6 @@
         ruff
         rust-analyzer
         lldb
-        tombi
-        prettier
       ];
     };
   };

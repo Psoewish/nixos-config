@@ -12,14 +12,9 @@
     };
 
     homeManager = {
-      lib,
-      helix-languages,
-      ...
-    }: {
       imports = [inputs.helix-plugins.homeManagerModules.default];
       programs.helix = {
         enable = true;
-        languages = lib.mkMerge helix-languages;
         settings.editor = {
           default-yank-register = "+";
           bufferline = "multiple";
