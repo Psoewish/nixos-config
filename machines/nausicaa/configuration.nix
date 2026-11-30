@@ -19,7 +19,6 @@
     mango
     shell.fish
     discord
-    foot
     kitty
     browsers.helium
     media._
