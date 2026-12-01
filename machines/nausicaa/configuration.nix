@@ -12,16 +12,19 @@
   };
 
   den.aspects.nausicaa.includes = with den.aspects; [
+    browsers._
     dev.git
     dev.editors._
     gaming._
     input-devices._
-    mango
+    luciole
+    media._
+    noctalia
+    noctalia-greeter
     shell.fish
+    umbriel
     discord
     kitty
-    browsers.helium
-    media._
     theme
   ];
 }
