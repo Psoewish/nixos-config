@@ -31,5 +31,8 @@
 
     helix-plugins.url = "github:maxschipper/helix-plugins-nix";
     helix-plugins.inputs.nixpkgs.follows = "nixpkgs";
+
+    sf-fonts.url = "github:fark1/sf-family-nix";
+    sf-fonts.inputs.nixpkgs.follows = "nixpkgs";
   };
 }

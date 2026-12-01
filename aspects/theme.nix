@@ -7,12 +7,17 @@ let
   };
 in {
   den.aspects.theme = {
-    nixos = {pkgs, ...}: {
+    nixos = {
+      pkgs,
+      inputs',
+      ...
+    }: {
       fonts = {
         packages = with pkgs; [
           inter
           maple-mono.NF-CN
           noto-fonts-color-emoji
+          inputs'.sf-fonts.packages.default
         ];
         fontconfig = {
           enable = true;
