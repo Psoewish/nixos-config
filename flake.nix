@@ -19,6 +19,7 @@
     mangowm.inputs.nixpkgs.follows = "nixpkgs";
 
     noctalia.url = "github:noctalia-dev/noctalia/cachix";
+    luciole.url = "github:noctalia-dev/luciole/cachix";
 
     helium.url = "github:oxcl/nix-flake-helium-browser";
 
