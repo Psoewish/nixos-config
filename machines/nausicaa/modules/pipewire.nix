@@ -1,33 +1,33 @@
 {
   den.aspects.nausicaa.nixos = {pkgs, ...}: {
     environment.systemPackages = with pkgs; [pipeweaver headsetcontrol];
-    systemd.user = {
-      timers."output-switch" = {
-        wantedBy = ["timers.target"];
-        timerConfig = {
-          OnBootSec = "2s";
-          OnUnitActiveSec = "2s";
-          AccuracySec = "1s";
-        };
-      };
-      services."output-switch".script = ''
-        state_file="$HOME/.local/state/output-switch-state"
-        current_state=$(${pkgs.headsetcontrol}/bin/headsetcontrol --connected) || exit 1
-        mkdir -p "$(dirname "$state_file")"
+    # systemd.user = {
+    #   timers."output-switch" = {
+    #     wantedBy = ["timers.target"];
+    #     timerConfig = {
+    #       OnBootSec = "2s";
+    #       OnUnitActiveSec = "2s";
+    #       AccuracySec = "1s";
+    #     };
+    #   };
+    #   services."output-switch".script = ''
+    #     state_file="$HOME/.local/state/output-switch-state"
+    #     current_state=$(${pkgs.headsetcontrol}/bin/headsetcontrol --connected) || exit 1
+    #     mkdir -p "$(dirname "$state_file")"
 
-        if [[ "$current_state" == "$(cat "$state_file" 2>/dev/null)" ]]; then
-          exit 0
-        fi
+    #     if [[ "$current_state" == "$(cat "$state_file" 2>/dev/null)" ]]; then
+    #       exit 0
+    #     fi
 
-        if [[ "$current_state" == "true" ]]; then
-          ${pkgs.pipeweaver}/bin/pipeweaver-client node edit Monitor set-target-mute-state muted
-        else
-          ${pkgs.pipeweaver}/bin/pipeweaver-client node edit Monitor set-target-mute-state unmuted
-        fi
+    #     if [[ "$current_state" == "true" ]]; then
+    #       ${pkgs.pipeweaver}/bin/pipeweaver-client node edit Monitor set-target-mute-state muted
+    #     else
+    #       ${pkgs.pipeweaver}/bin/pipeweaver-client node edit Monitor set-target-mute-state unmuted
+    #     fi
 
-        echo "$current_state" > "$state_file"
-      '';
-    };
+    #     echo "$current_state" > "$state_file"
+    #   '';
+    # };
     security.rtkit.enable = true;
     services = {
       pipewire = {
