@@ -20,12 +20,6 @@
         match.app_id = "^dev.noctalia.Noctalia$";
         default_floating = true;
       }
-      {
-        match.namespace = "^noctalia-(bar-[^\"]+|notification|dock|panel|attached-panel|osd)$";
-        blur = true;
-        blur_ignore_alpha = 0.6;
-        blur_optimized = false;
-      }
     ];
   };
 }
