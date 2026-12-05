@@ -36,5 +36,8 @@
 
     sf-fonts.url = "github:fark1/sf-family-nix";
     sf-fonts.inputs.nixpkgs.follows = "nixpkgs";
+
+    curseforge.url = "github:spitfire05/curseforge-appimage-nix";
+    curseforge.inputs.nixpkgs.follows = "nixpkgs";
   };
 }
