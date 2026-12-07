@@ -3,12 +3,15 @@
     fileSystems = {
       # OS drive (1TB nvme)
       "/boot" = {
-        device = "/dev/disk/by-uuid/DD85-64A8";
+        device = "/dev/disk/by-uuid/F573-C24A";
         fsType = "vfat";
-        options = ["fmask=0077" "dmask=0077"];
+        options = [
+          "fmask=0077"
+          "dmask=0077"
+        ];
       };
       "/" = {
-        device = "/dev/disk/by-uuid/1f85930f-d22e-41f4-a0f4-868dee3eb3e3";
+        device = "/dev/disk/by-uuid/cd554d13-fa58-43d7-a4d4-7bc3762af260";
         fsType = "xfs";
       };
 
