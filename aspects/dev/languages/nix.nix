@@ -7,7 +7,7 @@
           {
             name = "nix";
             auto-format = true;
-            language-servers = ["nixd" "nil" "scls"];
+            language-servers = ["nixd"];
             formatter.command = "alejandra";
           }
         ];
@@ -18,7 +18,7 @@
             command = "alejandra";
             arguments = ["--quiet" "--"];
           };
-          language_servers = ["nixd" "nil"];
+          language_servers = ["nixd"];
           extensions = ["nix"];
         };
       };
