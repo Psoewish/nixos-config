@@ -3,10 +3,6 @@
   inputs,
   ...
 }: {
-  # Easy debugging :)
-  flake.den = den;
-  flake.home = inputs.self.nixosConfigurations.nausicaa.config.home-manager.users.psoewish;
-
   imports = [
     inputs.den.flakeModule
     (inputs.import-tree [
