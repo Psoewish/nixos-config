@@ -9,14 +9,11 @@
       "/boot" = {
         device = "/dev/disk/by-uuid/5582-FDA7";
         fsType = "vfat";
-        options = [
-          "fmask=0077"
-          "dmask=0077"
-        ];
+        options = ["fmask=0077" "dmask=0077"];
       };
     };
 
-    swapDevices = [ { device = "/dev/disk/by-uuid/4071aba9-4533-4819-b234-a8903e58a990"; } ];
+    swapDevices = [{device = "/dev/disk/by-uuid/4071aba9-4533-4819-b234-a8903e58a990";}];
 
     services.zfs = {
       autoScrub.enable = true;
@@ -28,10 +25,7 @@
     boot = {
       supportedFilesystems.zfs = true;
       zfs = {
-        extraPools = [
-          "speedy"
-          "rusty"
-        ];
+        extraPools = ["speedy" "rusty"];
         forceImportRoot = false;
       };
     };

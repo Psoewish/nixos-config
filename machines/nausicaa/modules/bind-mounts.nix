@@ -1,15 +1,11 @@
 let
   mkBind = path: {
-    depends = [ "/data" ];
+    depends = ["/data"];
     device = "${path}";
     fsType = "none";
-    options = [
-      "bind"
-      "x-gvfs-hide"
-    ];
+    options = ["bind" "x-gvfs-hide"];
   };
-in
-{
+in {
   den.aspects.nausicaa.nixos = {
     fileSystems = {
       # XDG User Dirs

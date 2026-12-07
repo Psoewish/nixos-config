@@ -1,5 +1,5 @@
 {
-  den.aspects.mononoke.nixos = { pkgs, ... }: {
+  den.aspects.mononoke.nixos = {pkgs, ...}: {
     hardware = {
       enableAllFirmware = true;
       graphics = {
