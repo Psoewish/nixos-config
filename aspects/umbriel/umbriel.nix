@@ -8,7 +8,7 @@
     nixos = {
       imports = [inputs.umbriel.nixosModules.default];
       programs.umbriel.enable = true;
-      services.oo7.enable = true;
+      services.gnome.gnome-keyring.enable = true;
     };
     homeManager = {
       imports = [inputs.umbriel.homeModules.default];
