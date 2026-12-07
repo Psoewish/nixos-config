@@ -25,6 +25,9 @@ in
 
       # Games
       "/home/psoewish/.local/share/Steam/steamapps" = mkBind "/data/games/Steam/steamapps";
+      "/home/psoewish/Faugus/battlenet" = mkBind "/data/games/battlenet";
+      "/home/psoewish/Faugus/epic-games" = mkBind "/data/games/epic-games";
+      "/home/psoewish/Faugus/ubisoft-connect" = mkBind "/data/games/ubisoft-connect";
     };
   };
 }
