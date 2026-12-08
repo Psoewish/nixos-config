@@ -7,10 +7,12 @@
         vrr = "always";
         tearing = true;
         layout.mode = "master";
+        workspaces = "dynamic";
       };
       DP-2 = {
         position = [0 0];
         layout.mode = "scrolling";
+        workspaces = 1;
       };
     };
   };
