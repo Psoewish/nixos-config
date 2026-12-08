@@ -27,5 +27,8 @@
 
     curseforge.url = "github:spitfire05/curseforge-appimage-nix";
     curseforge.inputs.nixpkgs.follows = "nixpkgs";
+
+    deadband-nix.url = "github:psoewish/deadband-nix";
+    deadband-nix.inputs.nixpkgs.follows = "nixpkgs";
   };
 }
